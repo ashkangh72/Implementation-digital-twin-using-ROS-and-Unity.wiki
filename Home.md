@@ -9,7 +9,7 @@
 1. Add ROSBridgeLib to Unity
 2. Setting up ROS on Ubuntu
 ***
-### Create Digital-Twin of room control in the power station
+### Create a digital twin's of power station control room
 1. architecture
 2. create a physical environment
 3. create a listener
