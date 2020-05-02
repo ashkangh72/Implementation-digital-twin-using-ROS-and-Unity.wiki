@@ -1,7 +1,9 @@
-# Installation
-1. ## Unity on Windows
-2. ## ROS on Ubuntu
-3. ## Gazebo on Ubuntu
+## Installation
+1. ### Unity on Windows
+2. ### Install Ubunto on another system
+2.1 Install Ubuntu on Virtual Machine
+3. ### ROS on Ubuntu
+4. ### Gazebo on Ubuntu
 
 
 My reference for this tutorial was https://github.com/siemens/ros-sharp/wiki
