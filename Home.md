@@ -1,12 +1,12 @@
-## Installation
-1. ### Unity on Windows
-2. ### Install Ubunto on another system
+### Installation
+1. Unity on Windows
+2. Install Ubuntu on another system
    * 2.1 Install Ubuntu on Virtual Machine
-3. ### ROS on Ubuntu
-4. ### Gazebo on Ubuntu
+3. ROS on Ubuntu
+4. Gazebo on Ubuntu
 
 ***
-## Configuration
+### Configuration
 1. Add ROSBridgeLib to Unity
 2. Setting up ROS on Ubuntu
 
