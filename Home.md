@@ -16,5 +16,5 @@
 4. create a talker
 5. create a virtual environment
 6. create models
-7. Create a node for send and receive.
-My reference for this tutorial was https://github.com/siemens/ros-sharp/wiki
+7. Create a node for send and receive.<br/>
+**Note:** My reference for this tutorial was https://github.com/siemens/ros-sharp/wiki
