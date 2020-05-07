@@ -10,12 +10,12 @@
 2. Setting up ROS on Ubuntu
 ***
 ### Create a digital twin's of power station control room
-1. architecture
-2. create a physical environment
-3. create a listener
-4. create a talker
-5. create a virtual environment
-6. create models
+1. Architecture
+2. Create a physical environment
+3. Create a listener
+4. Create a talker
+5. Create a virtual environment
+6. Create models
 7. Create a node for send and receive.<br/>
 ***
 **Note:** My reference for this tutorial was https://github.com/siemens/ros-sharp/wiki
