@@ -3,7 +3,7 @@
 2. [Install Ubuntu on another system](https://github.com/ashkangh72/Implementation-digital-twin-using-ROS-and-Unity/wiki/2.-Install-Ubuntu-on-another-system)
    * 2.1 [Install Ubuntu on Virtual Machine](https://github.com/ashkangh72/Implementation-digital-twin-using-ROS-and-Unity/wiki/2.1-Ubuntu-on-oracle-VM)
 3. [ROS on Ubuntu](https://github.com/ashkangh72/Implementation-digital-twin-using-ROS-and-Unity/wiki/3.-ROS-on-Ubuntu)
-4. [Gazebo on Ubuntu](https://github.com/ashkangh72/Implementation-digital-twin-using-ROS-and-Unity/wiki/3.-Gazebo-on-Ubuntu)
+4. [Gazebo on Ubuntu](https://github.com/ashkangh72/Implementation-digital-twin-using-ROS-and-Unity/wiki/4.-Gazebo-on-Ubuntu)
 ***
 ### Configuration
 1. Add ROSBridgeLib to Unity
