@@ -15,7 +15,5 @@
 3. [Create a listener](https://github.com/ashkangh72/Implementation-digital-twin-using-ROS-and-Unity/wiki/3.3-Create-a-listener)
 4. [Create a talker](https://github.com/ashkangh72/Implementation-digital-twin-using-ROS-and-Unity/wiki/3.4-Create-a-talker)
 5. [Create a virtual environment](https://github.com/ashkangh72/Implementation-digital-twin-using-ROS-and-Unity/wiki/3.5-Create-a-virtual-environment)
-6. [Create models](https://github.com/ashkangh72/Implementation-digital-twin-using-ROS-and-Unity/wiki/3.6-Create-models)
-7. [Create a node for send and receive](https://github.com/ashkangh72/Implementation-digital-twin-using-ROS-and-Unity/wiki/3.7-Create-a-node-for-send-and-receive)<br/>
 ***
 **Note:** My reference for this tutorial was https://github.com/siemens/ros-sharp/wiki
